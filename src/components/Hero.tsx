@@ -40,6 +40,10 @@ export default function Hero() {
         {/* Tagline pill */}
         <FadeInSection>
           <div className="inline-flex items-center gap-2 bg-[rgba(232,115,42,0.12)] border border-[rgba(232,115,42,0.25)] rounded-lg px-5 py-2.5 mb-10">
+            <span className="relative flex h-2 w-2">
+              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
+              <span className="relative inline-flex rounded-full h-2 w-2 bg-green-500"></span>
+            </span>
             <span className="text-white/80 text-[17px] font-light">
               Live on Kalshi &amp; Polymarket
             </span>
@@ -55,7 +59,7 @@ export default function Hero() {
 
         {/* Subheading */}
         <FadeInSection>
-          <p className="text-[#F0A060] text-[22px] sm:text-[28px] md:text-[33px] font-light leading-normal mb-10 max-w-[800px] mx-auto">
+          <p className="text-[#F26522] text-[22px] sm:text-[28px] md:text-[33px] font-light leading-normal mb-10 max-w-[800px] mx-auto">
             Built to observe uncertainty, quantify belief, and move before consensus forms.
           </p>
         </FadeInSection>
@@ -65,7 +69,7 @@ export default function Hero() {
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <a
               href="#contact"
-              className="inline-block bg-[#E8732A] hover:bg-[#F08A3A] text-white text-[17px] font-light px-10 py-3.5 rounded transition-all duration-400 shadow-[0_1px_4px_rgba(0,0,0,0.6)] hover:shadow-[0_4px_16px_rgba(232,115,42,0.4)] hover:-translate-y-0.5"
+              className="inline-block bg-[#F26522] hover:bg-[#FF7B3D] text-white text-[17px] font-semibold px-10 py-3.5 rounded transition-all duration-400 shadow-[0_2px_8px_rgba(242,101,34,0.4)] hover:shadow-[0_4px_20px_rgba(242,101,34,0.6)] hover:-translate-y-0.5"
             >
               Get Started
             </a>

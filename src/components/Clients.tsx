@@ -100,8 +100,7 @@ export default function Clients() {
                   &ldquo;Prediction markets are powerful tools for forecasting
                   real-world events, but they remain inaccessible to newcomers
                   due to complex data formats and the need for deep analysis
-                  expertise. predictmax.ai changes that, just add the skill
-                  and let Claude Sonnet handle the analysis.&rdquo;
+                  expertise.&rdquo;
                 </p>
                 <p className="text-white/60 text-[18px] sm:text-[20px] font-light italic text-right">
                   The predictmax.ai Team

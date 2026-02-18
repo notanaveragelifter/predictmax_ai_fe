@@ -102,7 +102,7 @@ export default function Services() {
           <div className="flex flex-col sm:flex-row gap-4">
             <a
               href="#"
-              className="inline-block bg-[#E8732A] hover:bg-[#F08A3A] text-white text-[17px] font-light px-10 py-3.5 rounded transition-all duration-400 shadow-[0_1px_4px_rgba(0,0,0,0.6)] hover:shadow-[0_4px_16px_rgba(232,115,42,0.4)] hover:-translate-y-0.5"
+              className="inline-block bg-[#F26522] hover:bg-[#FF7B3D] text-white text-[17px] font-semibold px-10 py-3.5 rounded transition-all duration-400 shadow-[0_2px_8px_rgba(242,101,34,0.4)] hover:shadow-[0_4px_20px_rgba(242,101,34,0.6)] hover:-translate-y-0.5"
             >
               View API Docs
             </a>
