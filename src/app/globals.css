@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-dark-base: #0a0a0a;
+  --color-dark-accent: #E8732A;
+  --color-teal-light: #F0A060;
+  --color-teal-btn: #E8732A;
+  --color-overlay: rgba(10, 10, 10, 0.78);
+  --color-card-bg: rgba(232, 115, 42, 0.12);
+  --color-card-border: rgba(232, 115, 42, 0.15);
+  --color-text-muted: #b0a89e;
+  --color-services-bg: #0d0d0d;
+  --color-clients-bg: #f7f7f5;
+  --font-avenir: 'Avenir', 'Nunito Sans', 'Segoe UI', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-avenir);
+  background: transparent;
+  color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: var(--color-dark-accent);
+  color: #fff;
+}
+
+.fade-in-section {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.fade-in-section.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.fade-in-section.delay-1 { transition-delay: 0.1s; }
+.fade-in-section.delay-2 { transition-delay: 0.2s; }
+.fade-in-section.delay-3 { transition-delay: 0.3s; }
+.fade-in-section.delay-4 { transition-delay: 0.4s; }
+.fade-in-section.delay-5 { transition-delay: 0.5s; }
+
+@keyframes gradient-shift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes subtle-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
