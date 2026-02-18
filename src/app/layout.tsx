@@ -12,6 +12,10 @@ export const metadata: Metadata = {
   title: "predictmax.ai — AI Prediction Market Intelligence",
   description:
     "Democratizing prediction markets with institutional-grade analysis. Real-time data from Kalshi and Polymarket, AI-powered recommendations, and cross-platform arbitrage detection.",
+  icons: {
+    icon: "/favicon.png",
+    apple: "/favicon.png",
+  },
   openGraph: {
     title: "predictmax.ai — AI Prediction Market Intelligence",
     siteName: "predictmax.ai",
