@@ -9,7 +9,7 @@ const nunitoSans = Nunito_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "predictmax.ai — AI Prediction Market Intelligence",
+  title: "The Intelligence Layer for Prediction Markets",
   description:
     "Democratizing prediction markets with institutional-grade analysis. Real-time data from Kalshi and Polymarket, AI-powered recommendations, and cross-platform arbitrage detection.",
   icons: {

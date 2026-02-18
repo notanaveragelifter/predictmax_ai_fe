@@ -15,10 +15,10 @@ export default function Footer() {
 
             <div className="flex items-center gap-5">
               <a
-                href="mailto:contact@predictmax.ai"
+                href="mailto:singhajeet2312@gmail.com"
                 className="text-white/50 hover:text-white text-[14px] font-light transition-colors duration-300"
               >
-                contact@predictmax.ai
+                singhajeet2312@gmail.com
               </a>
 
               {/* GitHub placeholder */}

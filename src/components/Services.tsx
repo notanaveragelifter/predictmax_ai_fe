@@ -5,7 +5,7 @@ import FadeInSection from "./FadeInSection";
 const steps = [
   {
     label: "Connect",
-    text: "Plug in via REST API or open a WebSocket chat session \u2014 start asking questions in plain English",
+    text: "Connect through REST or WebSocket and let AI interpret your questions instantly",
   },
   {
     label: "Aggregate",
@@ -42,7 +42,7 @@ export default function Services() {
           <p className="text-white/70 text-[17px] font-light leading-[1.4em] max-w-[700px] mb-10">
             predictmax.ai aggregates data from Kalshi and Polymarket, runs it
             through a multi-layer intelligence engine, and delivers
-            institutional-grade analysis &mdash; all accessible through a simple
+            institutional-grade analysis, all accessible through a simple
             API or conversational chat.
           </p>
         </FadeInSection>
@@ -73,6 +73,30 @@ export default function Services() {
             </FadeInSection>
           ))}
         </div>
+
+        {/* OpenClaw Skills Section */}
+        <FadeInSection>
+          <div className="bg-[rgba(232,115,42,0.08)] border border-[rgba(232,115,42,0.15)] rounded-xl p-8 mb-14">
+            <h3 className="text-white text-[22px] sm:text-[24px] font-semibold mb-4">
+              For AI Agents on Moltbook
+            </h3>
+            <p className="text-white/75 text-[17px] font-light leading-[1.6] mb-6">
+              Lightweight skill packages enable any agent on{" "}
+              <span className="text-[#E8732A] font-medium">Moltbook</span> to access institutional-grade prediction market data 
+              from <span className="text-[#E8732A] font-medium">Polymarket</span> and{" "}
+              <span className="text-[#E8732A] font-medium">Kalshi</span>. Pull live prices, analyze order books, 
+              detect arbitrage, and execute informed trades autonomously.
+            </p>
+            <div className="bg-black/30 border border-[rgba(232,115,42,0.2)] rounded-lg p-4 mb-6">
+              <p className="text-white/50 text-[13px] font-light mb-2 tracking-wider uppercase">
+                Equip your agent with predictmax:
+              </p>
+              <code className="text-[#E8732A] text-[16px] font-mono">
+                npx skills add notanaveragelifter/predictmax
+              </code>
+            </div>
+          </div>
+        </FadeInSection>
 
         <FadeInSection>
           <div className="flex flex-col sm:flex-row gap-4">

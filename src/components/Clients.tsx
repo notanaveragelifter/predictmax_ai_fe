@@ -16,20 +16,20 @@ const useCases = [
   {
     title: "Developers",
     description:
-      "33 AI tools accessible via REST and WebSocket APIs. Integrate cross-platform prediction market intelligence directly into your applications",
+      "AI tools accessible via REST and WebSocket APIs. Integrate cross-platform prediction market intelligence directly into your applications. SDK coming soon.",
   },
   {
     title: "Newcomers",
     description:
-      "No expertise needed \u2014 just ask questions in natural language. predictmax.ai handles the complex analysis and explains results clearly",
+      "No expertise needed,  just ask questions in natural language. predictmax.ai handles the complex analysis and explains results clearly",
   },
 ];
 
 const capabilities = [
-  { label: "Markets Tracked", value: "1,000+" },
-  { label: "AI Tools Available", value: "33" },
+  { label: "Markets Tracked", value: "All" },
   { label: "Platforms Integrated", value: "Kalshi & Polymarket" },
-  { label: "Analysis Latency", value: "< 3s" },
+  { label: "Order Book Data", value: "Real-Time" },
+  { label: "Analysis Latency", value: "< 1s" },
 ];
 
 export default function Clients() {
@@ -52,7 +52,7 @@ export default function Clients() {
               <p className="text-white/70 text-[17px] font-light leading-[1.4em] mb-8">
                 Whether you&apos;re a seasoned trader, a market researcher, a
                 developer building on prediction markets, or someone just
-                getting started &mdash; predictmax.ai meets you where you are.
+                getting started, predictmax.ai meets you where you are.
               </p>
             </FadeInSection>
 
@@ -100,7 +100,7 @@ export default function Clients() {
                   &ldquo;Prediction markets are powerful tools for forecasting
                   real-world events, but they remain inaccessible to newcomers
                   due to complex data formats and the need for deep analysis
-                  expertise. predictmax.ai changes that &mdash; just add the skill
+                  expertise. predictmax.ai changes that, just add the skill
                   and let Claude Sonnet handle the analysis.&rdquo;
                 </p>
                 <p className="text-white/60 text-[18px] sm:text-[20px] font-light italic text-right">

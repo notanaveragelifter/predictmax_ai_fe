@@ -49,15 +49,14 @@ export default function Hero() {
         {/* Main heading */}
         <FadeInSection>
           <h1 className="text-white text-[42px] sm:text-[52px] md:text-[60px] font-bold leading-tight mb-4">
-            AI-Powered Prediction Market Intelligence
+            The Intelligence Layer for Prediction Markets
           </h1>
         </FadeInSection>
 
         {/* Subheading */}
         <FadeInSection>
           <p className="text-[#F0A060] text-[22px] sm:text-[28px] md:text-[33px] font-light leading-normal mb-10 max-w-[800px] mx-auto">
-            Democratizing prediction markets with institutional-grade analysis,
-            real-time data, and AI recommendations.
+            Built to observe uncertainty, quantify belief, and move before consensus forms.
           </p>
         </FadeInSection>
 
