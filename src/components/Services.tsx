@@ -87,11 +87,11 @@ export default function Services() {
               <span className="text-[#E8732A] font-medium">Kalshi</span>. Pull live prices, analyze order books, 
               detect arbitrage, and execute informed trades autonomously.
             </p>
-            <div className="bg-black/30 border border-[rgba(232,115,42,0.2)] rounded-lg p-4 mb-6">
+            <div className="bg-black/30 border border-[rgba(232,115,42,0.2)] rounded-lg p-4 mb-6 overflow-x-auto">
               <p className="text-white/50 text-[13px] font-light mb-2 tracking-wider uppercase">
                 Equip your agent with predictmax:
               </p>
-              <code className="text-[#E8732A] text-[16px] font-mono">
+              <code className="text-[#E8732A] text-[16px] font-mono block break-all">
                 npx skills add notanaveragelifter/predictmax
               </code>
             </div>
